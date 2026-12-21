@@ -83,13 +83,30 @@ npm test
 - In-memory DB mode is non-persistent (by design for easy setup)
 
 ## Code0 Experience
-Document 3-5 real tasks you did with Code0 during development. For each include:
-1. What you asked Code0
-2. How it helped
-3. What you checked/verified yourself
-4. Outcome
+1. Understanding the code
+can you walk me through the folder structure
+and explain how the frontend talks to the backend?
 
-Example tasks to try: generate/extend a controller, debug a failing test, write a test case, refactor validation, explain an error.
+2. Component development
+I need a React component for a form to create and edit issues.
+fields: title, description, assignee, priority, status.
+show an error message if the title is too short
+
+3. Testing
+write jest and supertest tests for my issues API.
+cover create, update, delete and invalid input
+
+
 
 ## Screenshots / Demo
-Add screenshots or a short demo link here.
+1. Understanding the code
+![alt text](image.png)
+
+2. Component development
+![alt text](image-1.png)
+
+3. Testing
+![alt text](image-2.png)
+
+![alt text](image-3.png)
+
